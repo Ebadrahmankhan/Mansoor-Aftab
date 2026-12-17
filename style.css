@@ -673,3 +673,57 @@ footer p {
         text-align: center;
     }
 }
+
+/* PERMANENT FIXED NAVIGATION */
+
+body {
+    padding-top: 85px;
+}
+
+.navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100%;
+    height: 85px;
+    min-height: 85px;
+    z-index: 99999 !important;
+
+    background: rgba(5, 3, 7, 0.98) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid #D6B36A;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* Keep navigation visible on mobile */
+
+@media (max-width: 700px) {
+    body {
+        padding-top: 75px;
+    }
+
+    .navbar {
+        height: 75px;
+        min-height: 75px;
+        flex-wrap: nowrap;
+        padding: 0 4%;
+        gap: 10px;
+    }
+
+    nav {
+        width: auto;
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+}
