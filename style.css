@@ -1,17 +1,18 @@
 
-/* =================================
-   MANSOOR AFTAB - LUXURY WEBSITE
-================================= */
+/* ==========================================
+   MANSOOR AFTAB - LUXURY TRAVEL PORTFOLIO
+   MIDNIGHT BLACK • ROYAL MAROON • GOLD
+========================================== */
 
 :root {
-    --black: #090709;
-    --black-soft: #110d10;
-    --maroon: #4b1025;
-    --maroon-light: #701c37;
-    --gold: #d7b46a;
-    --gold-light: #f1d89d;
-    --ivory: #f5efe5;
-    --muted: #b3a9aa;
+    --black: #050307;
+    --black-soft: #10070C;
+    --maroon: #390719;
+    --maroon-light: #64152F;
+    --gold: #D6B36A;
+    --gold-light: #F1D99F;
+    --ivory: #F5EFE8;
+    --muted: #B9AEB4;
 }
 
 * {
@@ -22,6 +23,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 100px;
 }
 
 body {
@@ -35,16 +37,29 @@ a {
 }
 
 
-/* NAVIGATION */
+/* ==========================================
+   STICKY NAVIGATION BAR
+========================================== */
 
 .navbar {
-    min-height: 90px;
+    width: 100%;
+    min-height: 85px;
     padding: 0 9%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #090709;
-    border-bottom: 1px solid #d7b46a24;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(5, 3, 7, 0.96);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid #D6B36A35;
+    box-shadow: 0 8px 30px #00000030;
 }
 
 .logo {
@@ -60,6 +75,7 @@ a {
 
 nav {
     display: flex;
+    align-items: center;
     gap: 34px;
 }
 
@@ -87,21 +103,25 @@ nav a:hover {
 }
 
 
-/* HERO */
+/* ==========================================
+   HERO SECTION
+========================================== */
 
 .hero {
     min-height: 740px;
     padding: 100px 10%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 70px;
+
     position: relative;
     overflow: hidden;
 
     background:
-        radial-gradient(ellipse at 85% 50%, #4b10254c, transparent 45%),
-        linear-gradient(110deg, #090709, #130b10);
+        radial-gradient(ellipse at 85% 50%, #390719 0%, transparent 48%),
+        linear-gradient(120deg, #050307, #10070C);
 }
 
 .hero-content {
@@ -169,7 +189,7 @@ h1 span {
 }
 
 .outline-button {
-    border: 1px solid #d7b46a70;
+    border: 1px solid #D6B36A70;
     color: var(--ivory);
 }
 
@@ -195,7 +215,9 @@ h1 span {
 }
 
 
-/* PROFILE PHOTO */
+/* ==========================================
+   PROFILE PHOTO
+========================================== */
 
 .portrait-area {
     width: 370px;
@@ -217,9 +239,17 @@ h1 span {
     height: 450px;
     padding: 10px;
     position: relative;
+
     border: 1px solid var(--gold);
     border-radius: 180px 180px 5px 5px;
-    background: linear-gradient(145deg, #d7b46a, #4b1025, #d7b46a);
+
+    background: linear-gradient(
+        145deg,
+        #D6B36A,
+        #390719,
+        #D6B36A
+    );
+
     box-shadow: 0 20px 70px #00000080;
 }
 
@@ -227,7 +257,7 @@ h1 span {
     content: "";
     position: absolute;
     inset: 5px;
-    border: 1px solid #f1d89d70;
+    border: 1px solid #F1D99F70;
     border-radius: 175px 175px 3px 3px;
     pointer-events: none;
     z-index: 2;
@@ -262,12 +292,15 @@ h1 span {
     left: -65px;
     bottom: 100px;
     padding: 17px;
-    background: #1a1015;
-    border: 1px solid #d7b46a50;
+
+    background: #1A1015;
+    border: 1px solid #D6B36A50;
+
     display: flex;
     align-items: center;
     gap: 13px;
     text-align: left;
+
     box-shadow: 0 15px 35px #00000060;
 }
 
@@ -295,13 +328,15 @@ h1 span {
     position: absolute;
     bottom: 25px;
     left: 10%;
-    color: #796c70;
+    color: #796C70;
     font-size: 9px;
     letter-spacing: 4px;
 }
 
 
-/* COMMON SECTIONS */
+/* ==========================================
+   COMMON SECTIONS
+========================================== */
 
 .section {
     padding: 110px 10%;
@@ -329,16 +364,18 @@ h1 span {
 }
 
 
-/* ABOUT */
+/* ==========================================
+   ABOUT SECTION
+========================================== */
 
 .about {
-    background:
-        linear-gradient(120deg, #130b10, #220d17);
+    background: linear-gradient(120deg, #10070C, #390719);
 }
 
 .about-content {
     max-width: 900px;
     margin: auto;
+
     display: flex;
     align-items: center;
     gap: 65px;
@@ -347,14 +384,18 @@ h1 span {
 .about-mark {
     min-width: 230px;
     height: 230px;
+
     border: 1px solid var(--gold);
-    outline: 1px solid #d7b46a40;
+    outline: 1px solid #D6B36A40;
     outline-offset: 9px;
+
     display: grid;
     place-items: center;
+
     font-family: 'Cormorant Garamond', serif;
     font-size: 85px;
     color: var(--gold);
+
     background: #090709;
 }
 
@@ -381,10 +422,12 @@ h1 span {
 }
 
 
-/* SERVICES */
+/* ==========================================
+   SERVICES
+========================================== */
 
 .services {
-    background: #090709;
+    background: #050307;
 }
 
 .service-grid {
@@ -396,8 +439,10 @@ h1 span {
 .service-card {
     min-height: 260px;
     padding: 32px 23px;
-    background: linear-gradient(145deg, #1c1016, #110d10);
-    border: 1px solid #d7b46a22;
+
+    background: linear-gradient(145deg, #390719, #10070C);
+    border: 1px solid #D6B36A22;
+
     position: relative;
     transition: 0.4s;
 }
@@ -405,7 +450,7 @@ h1 span {
 .service-card:hover {
     transform: translateY(-9px);
     border-color: var(--gold);
-    background: linear-gradient(145deg, #4b1025, #1b0d13);
+    background: linear-gradient(145deg, #64152F, #210A16);
 }
 
 .service-icon {
@@ -417,7 +462,7 @@ h1 span {
     position: absolute;
     right: 20px;
     top: 20px;
-    color: #d7b46a60;
+    color: #D6B36A60;
     font-size: 11px;
 }
 
@@ -434,16 +479,18 @@ h1 span {
 }
 
 
-/* QUOTE */
+/* ==========================================
+   QUOTE SECTION
+========================================== */
 
 .quote-section {
     padding: 115px 10%;
     text-align: center;
-    background:
-        linear-gradient(#12080dc9, #12080dc9),
-        linear-gradient(120deg, #4b1025, #090709);
-    border-top: 1px solid #d7b46a30;
-    border-bottom: 1px solid #d7b46a30;
+
+    background: linear-gradient(120deg, #64152F, #10070C);
+
+    border-top: 1px solid #D6B36A30;
+    border-bottom: 1px solid #D6B36A30;
 }
 
 .quote-content {
@@ -469,10 +516,12 @@ h1 span {
 }
 
 
-/* CONTACT */
+/* ==========================================
+   CONTACT SECTION
+========================================== */
 
 .contact {
-    background: #100b0e;
+    background: #10070C;
 }
 
 .contact-grid {
@@ -484,18 +533,21 @@ h1 span {
 .contact-card {
     min-height: 195px;
     padding: 25px 15px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background: #1b1016;
-    border: 1px solid #d7b46a30;
+
+    background: #390719;
+    border: 1px solid #D6B36A30;
+
     transition: 0.3s;
     text-align: center;
 }
 
 .contact-card:hover {
-    background: var(--maroon);
+    background: #64152F;
     border-color: var(--gold);
     transform: translateY(-6px);
 }
@@ -526,18 +578,22 @@ h1 span {
 }
 
 
-/* FOOTER */
+/* ==========================================
+   FOOTER
+========================================== */
 
 footer {
     min-height: 110px;
     padding: 25px 10%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 20px;
-    border-top: 1px solid #d7b46a30;
-    background: #090709;
+
+    border-top: 1px solid #D6B36A30;
+    background: #050307;
 }
 
 footer p {
@@ -551,7 +607,9 @@ footer p {
 }
 
 
-/* RESPONSIVE DESIGN */
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
 
 @media (max-width: 1000px) {
 
@@ -574,22 +632,37 @@ footer p {
     .contact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
 
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
 
 @media (max-width: 700px) {
 
     .navbar {
-        padding: 20px 5%;
+        padding: 15px 5%;
+        min-height: 80px;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 20px;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 32px;
     }
 
     nav {
-        gap: 17px;
+        width: 100%;
+        gap: 20px;
         flex-wrap: wrap;
         justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
     }
 
     .nav-button {
@@ -641,8 +714,13 @@ footer p {
     .section {
         padding: 80px 6%;
     }
+
 }
 
+
+/* ==========================================
+   SMALL PHONES
+========================================== */
 
 @media (max-width: 450px) {
 
@@ -672,58 +750,5 @@ footer p {
         flex-direction: column;
         text-align: center;
     }
-}
 
-/* PERMANENT FIXED NAVIGATION */
-
-body {
-    padding-top: 85px;
-}
-
-.navbar {
-    position: fixed !important;
-    top: 0 !important;
-    left: 0 !important;
-    right: 0 !important;
-    width: 100%;
-    height: 85px;
-    min-height: 85px;
-    z-index: 99999 !important;
-
-    background: rgba(5, 3, 7, 0.98) !important;
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-
-    border-bottom: 1px solid #D6B36A;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.6);
-}
-
-/* Keep navigation visible on mobile */
-
-@media (max-width: 700px) {
-    body {
-        padding-top: 75px;
-    }
-
-    .navbar {
-        height: 75px;
-        min-height: 75px;
-        flex-wrap: nowrap;
-        padding: 0 4%;
-        gap: 10px;
-    }
-
-    nav {
-        width: auto;
-        flex-wrap: nowrap;
-        gap: 10px;
-    }
-
-    nav a {
-        font-size: 9px;
-    }
-
-    .logo {
-        font-size: 29px;
-    }
 }
